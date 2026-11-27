@@ -24,15 +24,15 @@ a { color: inherit; }
 .hero-photo { position:absolute; inset:0; z-index:0; margin:0; }
 .hero-photo img { width:100%;height:100%;display:block;object-fit:cover;object-position:center; }
 .hero::before,.hero::after { content:""; position:absolute; pointer-events:none; border-radius:50%; filter:blur(2px); }
-.hero::before { inset:0;width:auto;height:auto;right:0;top:0;border-radius:0;filter:none;background:linear-gradient(90deg,rgba(249,238,217,.94) 0%,rgba(249,238,217,.86) 34%,rgba(249,238,217,.38) 61%,rgba(249,238,217,.03) 100%); }
+.hero::before { inset:0;width:auto;height:auto;right:0;top:0;border-radius:0;filter:none;background:linear-gradient(90deg,rgba(249,238,217,.98) 0%,rgba(249,238,217,.95) 34%,rgba(249,238,217,.62) 61%,rgba(249,238,217,.08) 100%); }
 .hero::after { width:610px;height:280px;right:9%;bottom:-230px;background:radial-gradient(ellipse,rgba(226,201,164,.25),transparent 70%); }
-.hero-copy { position:relative; z-index:1; max-width:520px; }
+.hero-copy { position:relative; z-index:1; width:min(100%,520px); padding:16px 20px 18px; margin-left:-20px; border-radius:14px; background:rgba(251,247,233,.54); -webkit-backdrop-filter:blur(5px); backdrop-filter:blur(5px); }
 .eyebrow { margin:0 0 10px; color:#72705e; letter-spacing:.16em; font-size:11px; line-height:1.6; }
-.hero .eyebrow { color:#7e6e56; }
+.hero .eyebrow { color:#82785f; }
 h1,h2,h3,p { margin-top:0; }
 h1,h2,h3 { font-weight:400; }
-.hero h1 { font-size:clamp(38px,4.1vw,58px); line-height:1.22; letter-spacing:.045em; margin:0 0 20px; }
-.hero-description { max-width:445px; color:#655d4d; font-size:15px; line-height:1.9; margin:0 0 26px; }
+.hero h1 { color:#68745e; font-size:clamp(38px,4.1vw,58px); line-height:1.22; letter-spacing:.045em; margin:0 0 20px; }
+.hero-description { max-width:445px; color:#6e695c; font-size:15px; line-height:1.9; margin:0 0 26px; }
 .pill-button,.submit-button { display:inline-flex; align-items:center; justify-content:center; background:var(--sage-deep); color:#fffef4; border:0; border-radius:999px; text-decoration:none; transition:background .2s ease,transform .2s ease; }
 .pill-button { min-width:108px; min-height:36px; padding:4px 18px; font-size:12px; letter-spacing:.08em; }
 .pill-button:hover,.submit-button:hover { background:#33663d; transform:translateY(-1px); }
@@ -120,7 +120,8 @@ h1,h2,h3 { font-weight:400; }
   .brand-mark img { width:59px;height:58px; }
   .hero { min-height:420px;padding-top:52px;padding-bottom:48px; }
   .hero-photo img { object-position:62% center; }
-  .hero::before { background:linear-gradient(90deg,rgba(249,238,217,.94) 0%,rgba(249,238,217,.88) 45%,rgba(249,238,217,.45) 72%,rgba(249,238,217,.12) 100%); }
+  .hero::before { background:linear-gradient(90deg,rgba(249,238,217,.98) 0%,rgba(249,238,217,.96) 45%,rgba(249,238,217,.84) 72%,rgba(249,238,217,.3) 100%); }
+  .hero-copy { padding:14px 16px 16px;margin-left:-16px;background:rgba(251,247,233,.68); }
   .hero h1 { font-size:39px; }
   .hero-description { font-size:13px;max-width:390px; }
   .hero-seal { width:65px;height:65px;right:8%;bottom:8%;font-size:12px; }
