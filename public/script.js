@@ -7,7 +7,7 @@ form.addEventListener('submit', (event) => {
 
   const data = new FormData(form);
   const summary = [
-    '你好，我想訂購燕麥風味曲奇：',
+    '你好，我想訂購麥椰花海葡萄曲奇：',
     `姓名：${data.get('surname')} ${data.get('givenName')}`,
     `電子郵件：${data.get('email')}`,
     `電話：${data.get('phone')}`,
@@ -18,13 +18,18 @@ form.addEventListener('submit', (event) => {
     '',
     '請協助確認訂單與付款方式。'
   ].filter(Boolean).join('\n');
+
   const whatsappUrl = `https://wa.me/85291935371?text=${encodeURIComponent(summary)}`;
   status.replaceChildren();
-  status.append('訂購資料已整理完成。請透過 WhatsApp 傳送資料，並傳送付款證明以便人工確認。 ');
+  status.append('已開啟店家 WhatsApp 並填入訂購資料。請在 WhatsApp 檢查內容後按「傳送」，店家才會收到訊息。若未自動開啟，請使用： ');
+
   const link = document.createElement('a');
   link.href = whatsappUrl;
   link.target = '_blank';
-  link.rel = 'noreferrer';
-  link.textContent = '開啟 WhatsApp';
+  link.rel = 'noopener noreferrer';
+  link.textContent = '重新開啟 WhatsApp';
   status.append(link);
+
+  // 開啟預填訊息；使用者必須在 WhatsApp 再按一次「傳送」才會實際送出。
+  window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
 });
