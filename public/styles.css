@@ -15,11 +15,9 @@
 html { scroll-behavior: smooth; scroll-padding-top: 32px; }
 body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--serif); font-size: 15px; font-weight: 400; line-height: 1.75; }
 a { color: inherit; }
-.site-header { height: 112px; position: relative; display: flex; flex-direction: column; align-items: center; background: rgba(255,255,249,.94); z-index: 2; }
-.platform-line { height: 32px; width: 100%; display: flex; justify-content: center; align-items: center; font: 12px/1 var(--sans); color: #322f27; }
-.platform-line span { margin-left: 5px; }
-.brand-mark { height: 80px; width: 100%; display: grid; place-items: center; border-top: 1px solid rgba(127,123,103,.08); background: rgba(248,239,217,.62); }
-.brand-mark img { width: 72px; height: 70px; object-fit: contain; }
+.site-header { height: 110px; position: relative; display: flex; flex-direction: column; align-items: center; background: #fff; z-index: 2; }
+.brand-mark { height: 110px; width: 100%; display: grid; place-items: center; background: #fff; }
+.brand-mark img { width: 102px; height: 104px; object-fit: contain; }
 .hero { min-height: 468px; position: relative; display: flex; align-items: center; overflow: hidden; padding: 48px var(--side) 54px; background: linear-gradient(105deg,#f9eed9 0%,#f8edda 48%,#f2dfc5 100%); }
 .hero-photo { position:absolute; inset:0; z-index:0; margin:0; }
 .hero-photo img { width:100%;height:100%;display:block;object-fit:cover;object-position:center; }
@@ -114,10 +112,9 @@ h1,h2,h3 { font-weight:400; }
 @media (max-width:760px) {
   :root { --side:22px; }
   body { font-size:14px; }
-  .site-header { height:91px; }
-  .platform-line { height:26px;font-size:10px; }
-  .brand-mark { height:65px; }
-  .brand-mark img { width:59px;height:58px; }
+  .site-header { height:92px; }
+  .brand-mark { height:92px; }
+  .brand-mark img { width:90px;height:88px; }
   .hero { min-height:420px;padding-top:52px;padding-bottom:48px; }
   .hero-photo img { object-position:62% center; }
   .hero::before { background:linear-gradient(90deg,rgba(249,238,217,.98) 0%,rgba(249,238,217,.96) 45%,rgba(249,238,217,.84) 72%,rgba(249,238,217,.3) 100%); }
