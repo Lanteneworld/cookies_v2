@@ -88,8 +88,8 @@ h1,h2,h3 { font-weight:400; }
 .product-choice legend { padding:0; }
 .product-choice img { display:block;width:248px;height:248px;margin:8px 0 1px;object-fit:cover; }
 .product-choice p { width:248px;margin:0;color:#777467;text-align:center;font-size:12px; }
-.product-choice .product-details { width:min(248px,100%);margin-top:9px;color:#777467;font-size:12px;line-height:1.75; }
-.product-choice .product-details p { width:auto;margin:0 0 4px;text-align:left; }
+.product-choice .product-details { width:min(248px,100%);margin-top:9px;color:#777467;font-size:13px;line-height:1.75; }
+.product-choice .product-details p { width:auto;margin:0 0 4px;text-align:left;font-size:13px; }
 .order-form input[type=number] { padding-right:15px; }
 .order-form textarea { border-radius:20px;min-height:92px;resize:vertical; }
 .field-hint { margin:-11px 0 -2px;color:#898778;font-size:11px;line-height:1.6; }
