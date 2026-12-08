@@ -98,7 +98,16 @@
           </div>
           <label>電子郵件地址 *<input name="email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
           <label>電話號碼 *<div class="phone-input">🇭🇰+852<input name="phone" type="tel" autocomplete="tel" placeholder="請輸入電話號碼" required></div></label>
-          <fieldset class="product-choice"><legend>產品選擇 *</legend><input type="hidden" name="product" value="麥椰花海葡萄曲奇"><img src="images/cookie-box.png" alt="紅色格紋曲奇禮盒" loading="lazy"><p>麥椰花海葡萄曲奇</p></fieldset>
+          <fieldset class="product-choice">
+            <legend>產品選擇 *</legend>
+            <input type="hidden" name="product" value="麥椰花海葡萄曲奇">
+            <img src="images/cookie-box.png" alt="紅色格紋曲奇禮盒" loading="lazy">
+            <p>麥椰花海葡萄曲奇</p>
+            <div class="product-details">
+              <p>產品規格：每罐約 40 件（約 500 克）</p>
+              <p>售價：首罐 HK$320；第二罐及以上每罐 HK$290</p>
+            </div>
+          </fieldset>
           <label>數量 *<input name="quantity" type="number" min="1" value="1" required></label>
           <label>請填寫您的收貨地址：<input name="address" type="text" autocomplete="street-address" placeholder="請輸入收貨地址" required></label>
           <p class="field-hint">如選用順豐速遞，請填寫順豐自助櫃／順豐站收貨地址及代碼。</p>
